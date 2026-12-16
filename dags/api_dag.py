@@ -1,6 +1,7 @@
-from airflow.sdk import dag, task, PokeReturnValue
 from datetime import datetime
+
 import requests
+from airflow.sdk import PokeReturnValue, dag, task
 
 
 @dag(start_date=datetime(2022, 12, 1), schedule="@daily", catchup=False)

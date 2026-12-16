@@ -1,8 +1,6 @@
-import os
 
 from airflow.providers.standard.operators.bash import BashOperator
 from airflow.sdk import dag
-from airflow.sdk.definitions.decorators import task
 
 
 @dag(

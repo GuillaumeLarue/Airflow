@@ -1,5 +1,5 @@
-from airflow.sdk import dag
 from airflow.providers.standard.operators.bash import BashOperator
+from airflow.sdk import dag
 
 
 @dag(schedule=None, tags=["lab", "bonus"], doc_md=__doc__)

@@ -1,7 +1,7 @@
 from datetime import datetime
 
 from airflow.providers.standard.operators.python import PythonOperator
-from airflow.sdk import dag, chain
+from airflow.sdk import chain, dag
 
 default_args = {
     'retries': 3,

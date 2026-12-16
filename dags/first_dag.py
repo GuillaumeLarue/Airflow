@@ -1,6 +1,8 @@
-from airflow.sdk import dag, task
-from airflow.providers.standard.sensors.filesystem import FileSensor
 from datetime import datetime
+
+from airflow.providers.standard.sensors.filesystem import FileSensor
+from airflow.sdk import dag, task
+
 
 @dag(
     schedule=None,
