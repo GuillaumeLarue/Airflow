@@ -10,4 +10,3 @@ def generate_dag():
 
 
 generate_dag()
-

@@ -13,4 +13,6 @@ def cli():
         return 42
 
     my_task(80)
+
+
 cli()

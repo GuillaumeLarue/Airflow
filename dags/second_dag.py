@@ -3,12 +3,7 @@ from datetime import datetime
 from airflow.sdk import dag, task
 
 
-@dag(
-    schedule=None,
-    start_date=datetime(2023, 1, 1),
-    tags=['sensor'],
-    catchup=False
-)
+@dag(schedule=None, start_date=datetime(2023, 1, 1), tags=["sensor"], catchup=False)
 def second_dag():
 
     @task
@@ -16,5 +11,6 @@ def second_dag():
         print("Hi")
 
     runme()
+
 
 second_dag()

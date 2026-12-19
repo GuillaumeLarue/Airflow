@@ -14,3 +14,11 @@ uv sync
 
 docker compose up -d --build
 ```
+
+
+Format files :
+```bash
+uv run ruff check
+uv run ruff check --fix
+uv run ruff format
+```

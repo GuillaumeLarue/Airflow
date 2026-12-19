@@ -6,6 +6,7 @@ from airflow.sdk import dag
 def _say_hello():
     print("hello from task_a")
 
+
 @dag(schedule=None)
 def my_dag():
     task_a = PythonOperator(
@@ -24,5 +25,6 @@ def my_dag():
     )
 
     task_a >> task_b >> task_c
+
 
 my_dag()
